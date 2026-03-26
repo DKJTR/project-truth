@@ -1,0 +1,1 @@
+../PM-OS-core/templates/okr-template.md

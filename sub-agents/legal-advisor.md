@@ -1,0 +1,1 @@
+../PM-OS-core/sub-agents/legal-advisor.md

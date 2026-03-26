@@ -1,0 +1,13 @@
+# OS files
+.DS_Store
+
+# Secrets
+.env
+.env.*
+credentials*.json
+
+# Claude local settings (contains tokens)
+.claude/settings.local.json
+
+# Playwright screenshots
+.playwright-mcp/

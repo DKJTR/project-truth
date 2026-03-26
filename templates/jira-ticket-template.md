@@ -1,0 +1,1 @@
+../PM-OS-core/templates/jira-ticket-template.md

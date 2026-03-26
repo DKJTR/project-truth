@@ -1,0 +1,1 @@
+../PM-OS-core/templates/prd-template.md

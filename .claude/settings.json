@@ -1,0 +1,44 @@
+{
+  "permissions": {
+    "deny": [
+      "Edit(file_path=**/.env*)",
+      "Write(file_path=**/.env*)",
+      "Edit(file_path=**/credentials*.json)",
+      "Write(file_path=**/credentials*.json)"
+    ]
+  },
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": ".claude/hooks/session-context.sh"
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "Write|Edit|NotebookEdit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "git add -A 2>/dev/null; true"
+          }
+        ]
+      }
+    ],
+    "SessionStart": [
+      {
+        "matcher": "compact",
+        "hooks": [
+          {
+            "type": "command",
+            "command": ".claude/hooks/compact-context.sh"
+          }
+        ]
+      }
+    ]
+  }
+}
